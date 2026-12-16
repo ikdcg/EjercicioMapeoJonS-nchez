@@ -1,0 +1,85 @@
+-------------------------------------------------------------------------------
+Test set: es.plaiaundi.ud4orm.parte1.BibliotecaOrmTest
+-------------------------------------------------------------------------------
+Tests run: 14, Failures: 2, Errors: 5, Skipped: 0, Time elapsed: 8.784 s <<< FAILURE! -- in es.plaiaundi.ud4orm.parte1.BibliotecaOrmTest
+es.plaiaundi.ud4orm.parte1.BibliotecaOrmTest.t1_3_miembroIdAutogenerado -- Time elapsed: 0.046 s <<< ERROR!
+org.hibernate.internal.util.config.ConfigurationException: Could not locate cfg.xml resource [hibernate.cfg.xml]
+	at org.hibernate.boot.cfgxml.internal.ConfigLoader.loadConfigXmlResource(ConfigLoader.java:53)
+	at org.hibernate.boot.registry.StandardServiceRegistryBuilder.configure(StandardServiceRegistryBuilder.java:254)
+	at org.hibernate.boot.registry.StandardServiceRegistryBuilder.configure(StandardServiceRegistryBuilder.java:243)
+	at es.plaiaundi.ud4orm.parte1.HibernateUtil.getSessionFactory(HibernateUtil.java:23)
+	at es.plaiaundi.ud4orm.parte1.BaseOrmTest.abrirSessionFactory(BaseOrmTest.java:24)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+es.plaiaundi.ud4orm.parte1.BibliotecaOrmTest.t1_10_buscarMiembroPorEmail -- Time elapsed: 0.057 s <<< ERROR!
+org.hibernate.internal.util.config.ConfigurationException: Could not locate cfg.xml resource [hibernate.cfg.xml]
+	at org.hibernate.boot.cfgxml.internal.ConfigLoader.loadConfigXmlResource(ConfigLoader.java:53)
+	at org.hibernate.boot.registry.StandardServiceRegistryBuilder.configure(StandardServiceRegistryBuilder.java:254)
+	at org.hibernate.boot.registry.StandardServiceRegistryBuilder.configure(StandardServiceRegistryBuilder.java:243)
+	at es.plaiaundi.ud4orm.parte1.HibernateUtil.getSessionFactory(HibernateUtil.java:23)
+	at es.plaiaundi.ud4orm.parte1.BaseOrmTest.abrirSessionFactory(BaseOrmTest.java:24)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+es.plaiaundi.ud4orm.parte1.BibliotecaOrmTest.t1_1_sessionFactoryArranca -- Time elapsed: 0.015 s <<< ERROR!
+org.hibernate.internal.util.config.ConfigurationException: Could not locate cfg.xml resource [hibernate.cfg.xml]
+	at org.hibernate.boot.cfgxml.internal.ConfigLoader.loadConfigXmlResource(ConfigLoader.java:53)
+	at org.hibernate.boot.registry.StandardServiceRegistryBuilder.configure(StandardServiceRegistryBuilder.java:254)
+	at org.hibernate.boot.registry.StandardServiceRegistryBuilder.configure(StandardServiceRegistryBuilder.java:243)
+	at es.plaiaundi.ud4orm.parte1.HibernateUtil.getSessionFactory(HibernateUtil.java:23)
+	at es.plaiaundi.ud4orm.parte1.BaseOrmTest.abrirSessionFactory(BaseOrmTest.java:24)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+es.plaiaundi.ud4orm.parte1.BibliotecaOrmTest.t1_6_listarLibrosOrdenadosPorId -- Time elapsed: 0.070 s <<< ERROR!
+org.hibernate.internal.util.config.ConfigurationException: Could not locate cfg.xml resource [hibernate.cfg.xml]
+	at org.hibernate.boot.cfgxml.internal.ConfigLoader.loadConfigXmlResource(ConfigLoader.java:53)
+	at org.hibernate.boot.registry.StandardServiceRegistryBuilder.configure(StandardServiceRegistryBuilder.java:254)
+	at org.hibernate.boot.registry.StandardServiceRegistryBuilder.configure(StandardServiceRegistryBuilder.java:243)
+	at es.plaiaundi.ud4orm.parte1.HibernateUtil.getSessionFactory(HibernateUtil.java:23)
+	at es.plaiaundi.ud4orm.parte1.BaseOrmTest.abrirSessionFactory(BaseOrmTest.java:24)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+es.plaiaundi.ud4orm.parte1.BibliotecaOrmTest.t1_3_miembroGuardaYRecuperaFecha -- Time elapsed: 0.061 s <<< ERROR!
+org.hibernate.internal.util.config.ConfigurationException: Could not locate cfg.xml resource [hibernate.cfg.xml]
+	at org.hibernate.boot.cfgxml.internal.ConfigLoader.loadConfigXmlResource(ConfigLoader.java:53)
+	at org.hibernate.boot.registry.StandardServiceRegistryBuilder.configure(StandardServiceRegistryBuilder.java:254)
+	at org.hibernate.boot.registry.StandardServiceRegistryBuilder.configure(StandardServiceRegistryBuilder.java:243)
+	at es.plaiaundi.ud4orm.parte1.HibernateUtil.getSessionFactory(HibernateUtil.java:23)
+	at es.plaiaundi.ud4orm.parte1.BaseOrmTest.abrirSessionFactory(BaseOrmTest.java:24)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+es.plaiaundi.ud4orm.parte1.BibliotecaOrmTest.t1_3_miembroTablaYColumnas -- Time elapsed: 0.328 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <1> but was: <0>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:166)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:161)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:632)
+	at es.plaiaundi.ud4orm.parte1.BibliotecaOrmTest.t1_3_miembroTablaYColumnas(BibliotecaOrmTest.java:67)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+es.plaiaundi.ud4orm.parte1.BibliotecaOrmTest.t1_2_libroXmlTablaYColumnas -- Time elapsed: 0.237 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <1> but was: <0>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:166)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:161)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:632)
+	at es.plaiaundi.ud4orm.parte1.BibliotecaOrmTest.t1_2_libroXmlTablaYColumnas(BibliotecaOrmTest.java:58)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+<!-- Con Maven este fichero va en src/main/resources -->
+<hibernate-mapping>
+    <class name="es.plaiaundi.ud4orm.parte1.Libro" table="libros_hibernate">
+
+        <!-- Todo objeto necesita una clave primaria. identity = autoincremental -->
+        <id name="id" type="int" column="id">
+            <generator class="identity"/>
+        </id>
+
+        <!-- name = atributo Java (se accede por getter/setter), column = columna de la tabla -->
+        <!-- TODO 1.2: este mapeo tiene DOS errores. Los tests t1_2_* te dicen cuales fallan. -->
+        <property name="titulo" column="titulo" type="string"/>
+        <property name="autor" column="autor" type="string"/>
+        <property name="anoPublicacion" column="ano_publicacion" type="int"/>
+        <property name="genero" column="genero" type="string"/>
+        
+        
+    </class>
+</hibernate-mapping>

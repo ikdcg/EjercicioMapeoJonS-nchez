@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<!-- Fichero de configuracion de Hibernate. Con Maven va en src/main/resources. -->
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- Conexion: H2 en memoria (la base de datos vive mientras viva la JVM) -->
+			<property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+			
+			<property name="hibernate.connection.url">jdbc:mysql://localhost:3306/biblioteca?serverTimezone=UTC</property>
+			
+			<property name="hibernate.connection.username">root</property>
+			
+			<property name="hibernate.connection.password">root!</property>
+			
+			<property name="hibernate.dialect">org.hibernate.dialect.MySQL8Dialect</property>
+
+        <!-- Para usar MySQL: cambia las 5 propiedades de arriba por estas y anade el conector en el pom.xml
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/biblioteca</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">password</property>
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQL8Dialect</property>
+        -->
+
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+        <!-- create | create-drop | update | validate  (TODO 1.11) -->
+		<property name="hibernate.hbm2ddl.auto">create</property>
+        <!-- Mapeo con XML -->
+        <mapping resource="libro.hbm.xml"/>
+        <!-- Mapeo con anotaciones -->	
+        <mapping class="es.plaiaundi.ud4orm.parte1.Miembro"/>
+
+    </session-factory>
+</hibernate-configuration>

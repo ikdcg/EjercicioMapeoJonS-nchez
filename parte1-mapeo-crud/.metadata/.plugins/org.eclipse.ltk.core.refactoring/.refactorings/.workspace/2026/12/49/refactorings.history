@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Delete resource &apos;parte1-mapeo-crud&apos;" deleteContents="false" description="Delete resource &apos;parte1-mapeo-crud&apos;" element1="/parte1-mapeo-crud" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1796208828676"/>&#x0A;<refactoring comment="Delete 3 resources" deleteContents="false" description="Delete 3 resources" element1="/02_Ejercicio_Cine" element2="/03_Ejercicio_Biblioteca" element3="/UD2.3_Conectores_Jon" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="3" stamp="1796209806677"/>
+</session>
